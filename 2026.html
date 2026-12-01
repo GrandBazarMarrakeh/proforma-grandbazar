@@ -2182,7 +2182,7 @@ function genererDocument(){
   const bgBloc = document.getElementById('bloc-guide');
   if(bgBloc) bgBloc.classList.toggle('hide-print', gStatut !== 'offert');
 
-  setTimeout(()=>window.print(), 150);
+  if(!window.gbSansImpression) setTimeout(()=>window.print(), 150);   // décidé tout de suite : « Enregistrer » n'ouvre plus la fenêtre d'impression
 }
 </script>
 
@@ -2941,8 +2941,12 @@ function genererDocument(){
       if(cs.display==='none'||!t.offsetWidth) return;
       var d=document.createElement('div'); d.className='gb-miroir-texte';
       ['fontFamily','fontSize','fontWeight','fontStyle','color','lineHeight','letterSpacing','textAlign','paddingTop','paddingRight','paddingBottom','paddingLeft','borderTop','borderRight','borderBottom','borderLeft','backgroundColor','marginTop','marginRight','marginBottom','marginLeft'].forEach(function(k){ d.style[k]=cs[k]; });
-      d.style.boxSizing='border-box'; d.style.width=t.offsetWidth+'px'; d.style.minHeight=cs.minHeight;
-      d.style.whiteSpace='pre-wrap'; d.style.overflowWrap='break-word'; d.style.wordBreak='break-word';
+      d.style.boxSizing='border-box'; d.style.minHeight=cs.minHeight;
+      // 01/12/2026 : jamais de largeur en pixels (mesurée à la taille de l'écran, elle élargissait la colonne de gauche et coupait « Détails de la prestation » sur la page A4)
+      var parent=window.getComputedStyle(t.parentNode);
+      if(parent.display.indexOf('flex')>=0 && parent.flexDirection.indexOf('row')===0){ d.style.flex='1 1 0'; d.style.width='0'; } else { d.style.width='100%'; }
+      d.style.maxWidth='100%'; d.style.minWidth='0';
+      d.style.whiteSpace='pre-wrap'; d.style.overflowWrap='anywhere'; d.style.wordBreak='break-word';
       d.textContent=t.value||'';
       t.parentNode.insertBefore(d,t);
       miroirs.push({t:t,d:d,affichage:t.style.getPropertyValue('display'),priorite:t.style.getPropertyPriority('display')});
@@ -2958,9 +2962,9 @@ function genererDocument(){
     gbInjectCaptureStyle();
     var origTitle=document.title;
     // Prépare la vue impression (construit les récaps) SANS lancer l'impression
-    var realPrint=window.print; window.print=function(){};
+    window.gbSansImpression=true;
     try{ if(typeof genererDocument==='function') genererDocument(); }catch(e){}
-    window.print=realPrint;
+    window.gbSansImpression=false;
     // Réimpose le bloc de règlement : gbApplyTypeVisibility ci-dessous peut le remasquer
     try{ gbForcerReglement(); }catch(e){}
     // Réapplique le masquage facture + le montant en lettres à jour (après recalcul de genererDocument)
@@ -3005,9 +3009,9 @@ function genererDocument(){
       // Construit les tableaux récap (cuisine/bar/guide) AVANT de lire gbMeta(), sinon cuisineResume/barResume partent vides
       // (genererDocument() programme un window.print() 150ms plus tard → on neutralise le temps que ce délai passe)
       if(typeof genererDocument==='function'){
-        var _realPrint=window.print; window.print=function(){};
+        window.gbSansImpression=true;
         try{ genererDocument(); }catch(e){}
-        setTimeout(function(){ window.print=_realPrint; }, 250);
+        window.gbSansImpression=false;
       }
       const aCorriger=gbControleSaisie();
       if(aCorriger.length && !confirm('⚠️ À vérifier avant d\'enregistrer :\n\n• '+aCorriger.join('\n• ')+'\n\nOK = enregistrer quand même\nAnnuler = revenir corriger (rien n\'est enregistré ni envoyé)')){
@@ -3126,7 +3130,7 @@ function genererDocument(){
     }catch(e){ alert('❌ '+e.message); }
   };
 
-  window.gbApi=gbApi;window.gbMeta=gbMeta;window.gbCollectState=gbCollectState;window.gbGenererSilencieux=function(){if(typeof genererDocument==='function'){var rp=window.print;window.print=function(){};try{genererDocument();}catch(e){}setTimeout(function(){window.print=rp;},250);}};
+  window.gbApi=gbApi;window.gbMeta=gbMeta;window.gbCollectState=gbCollectState;window.gbGenererSilencieux=function(){if(typeof genererDocument==='function'){window.gbSansImpression=true;try{genererDocument();}catch(e){}window.gbSansImpression=false;}};
   window.gbNouveau=function(){ window.gbCarteDoc=null; window.GB_currentId=null; gbCloseModal(); alert('🆕 Nouveau document.\nLe prochain « Enregistrer » créera un nouveau numéro.'); };
   window.gbCloseModal=function(){ const m=document.getElementById('gb-modal'); if(m) m.style.display='none'; };
 
