@@ -145,7 +145,7 @@ textarea.field-value{resize:none;overflow:hidden;line-height:1.4;min-height:1.4e
 .rib-warning strong{font-weight:700}
 .notes-area label{color:var(--text-light);font-size:10px;display:block;margin-bottom:3px}
 .notes-area textarea{width:100%;font-family:'Cormorant Garamond',serif;font-size:11.5px;border:1px dashed var(--border);background:var(--cream);padding:7px;resize:vertical;min-height:44px;outline:none}
-.signatures{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:18px 0 10px}
+.signatures{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:10px 0 8px}
 .sig-block{border-top:2px solid var(--navy);padding-top:8px;font-size:10px;color:var(--text-light)}
 .sig-block strong{display:block;color:var(--navy);font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-bottom:3px}
 .sig-zone{height:44px;border-bottom:1px dashed var(--border);margin-top:4px}
@@ -491,6 +491,9 @@ body.gb-directe-mode #directe-block{display:block!important}
           <input type="checkbox"><div class="carte-item-name"><strong data-fr>Huîtres de Dakhla</strong><strong data-en>Dakhla Oysters</strong></div>
           <div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">120 DH</div></div>
 <div class="carte-item" data-id="e10" data-prix="90" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Nems au Fromage</strong><strong data-en>Cheese Spring Rolls</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">90 DH</div></div>
+<div class="carte-item" data-id="e11" data-prix="140" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Tartare de Thon Rouge</strong><strong data-en>Red Tuna Tartare</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">140 DH</div></div>
+<div class="carte-item" data-id="e12" data-prix="90" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Salade Grecque</strong><strong data-en>Greek Salad</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">90 DH</div></div>
+<div class="carte-item" data-id="e13" data-prix="110" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Pastilla aux Fruits de Mer</strong><strong data-en>Seafood Pastilla</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">110 DH</div></div>
 <div class="carte-item" data-id="e9" data-prix="130" onclick="toggleItem(this)">
           <input type="checkbox"><div class="carte-item-name"><strong data-fr>Burrata sur Lit de Tomates</strong><strong data-en>Burrata on a Bed of Tomatoes</strong><br><span class="carte-item-desc" data-fr>Burrata, tomates cerises, sauce pistou</span><span class="carte-item-desc" data-en>Burrata with cherry tomatoes and pistou sauce</span></div>
           <div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">130 DH</div></div>
@@ -551,6 +554,7 @@ body.gb-directe-mode #directe-block{display:block!important}
 <div class="carte-item" data-id="p9" data-prix="180" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Tajine de Bœuf</strong><strong data-en>Beef Tajine</strong><br><span class="carte-item-desc" data-fr>Pruneau — Signature</span><span class="carte-item-desc" data-en>With prunes — Signature</span></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">180 DH</div></div>
 <div class="carte-item" data-id="p10" data-prix="180" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong>Tanjia</strong><br><span class="carte-item-desc" data-fr>La spécialité de Marrakech : bœuf cuit à basse température, oignons, safran, huile d'olive, curcuma, beurre salé</span><span class="carte-item-desc" data-en>Marrakech specialty: slow-cooked beef, onions, saffron, olive oil, turmeric and salted butter</span></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">180 DH</div></div>
 <div class="carte-item" data-id="p12" data-prix="170" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Seffa de Poulet</strong><strong data-en>Chicken Seffa</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">170 DH</div></div>
+<div class="carte-item" data-id="p13" data-prix="170" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Tajine de Bœuf Courgette et Thym</strong><strong data-en>Beef Tajine with Zucchini and Thyme</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">170 DH</div></div>
 <div class="carte-item" data-id="p11" data-prix="195" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Tajine Makfoul</strong><strong data-en>Makfoul Tajine</strong><br><span class="carte-item-desc" data-fr>Agneau, fruits secs et tomate</span><span class="carte-item-desc" data-en>Lamb, dried fruits and tomato</span></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">195 DH</div></div>
         </div>
         <div class="bar-accordion carte-section-title" style="margin-top:8px" onclick="toggleAccordion('acc-intl')" data-fr>— 🌍 Plats Internationaux —</div><div class="bar-accordion carte-section-title" style="margin-top:8px" onclick="toggleAccordion('acc-intl')" data-en>— 🌍 International Dishes —</div>
@@ -571,6 +575,8 @@ body.gb-directe-mode #directe-block{display:block!important}
 <div class="carte-item" data-id="i12" data-prix="270" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Entrecôte</strong><strong data-en>Ribeye Steak</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">270 DH</div></div>
 <div class="carte-item" data-id="i13" data-prix="270" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Poisson Grillé du Jour</strong><strong data-en>Grilled Fish of the Day</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">270 DH</div></div>
 <div class="carte-item" data-id="i14" data-prix="290" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Souris d'Agneau</strong><strong data-en>Lamb Shank</strong><br><span class="carte-item-desc" data-fr>Purée, sauce d'agneau</span><span class="carte-item-desc" data-en>Mashed potato, lamb jus</span></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">290 DH</div></div>
+<div class="carte-item" data-id="i15" data-prix="140" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Linguine aux Fruits de Mer</strong><strong data-en>Seafood Linguine</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">140 DH</div></div>
+<div class="carte-item" data-id="i16" data-prix="230" data-nouveau="2027" style="display:none" onclick="toggleItem(this)"><input type="checkbox"><div class="carte-item-name"><strong data-fr>Sole Grillée ou Meunière</strong><strong data-en>Grilled or Meunière Sole</strong></div><div class="carte-qty"><input type="number" min="0" value="0" onclick="event.stopPropagation()" oninput="recalc()"></div><div class="carte-item-price">230 DH</div></div>
         <div id="accomp-bloc" style="padding:10px 12px;background:rgba(201,168,76,.08);border:1px dashed var(--gold);margin:6px 0;border-radius:3px;" class="screen-only">
           <div style="font-size:10px;color:var(--navy);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px" data-fr>🥗 Accompagnements — un par plat ci-dessus</div>
           <div style="font-size:10px;color:var(--navy);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px" data-en>🥗 Side dishes — one per main above</div>
@@ -1246,7 +1252,7 @@ body.gb-directe-mode #directe-block{display:block!important}
 
     <!-- RÉGIMES ALIMENTAIRES -->
     <div class="regimes-box">
-      <h3 data-fr>⚠ Régimes alimentaires — sans porc, viande halal — à préciser au minimum 72h avant</h3>
+      <h3 data-fr>⚠ Régimes alimentaires — sans porc, viande halal — à préciser 72h avant</h3>
       <h3 data-en>⚠ Dietary requirements — no pork, halal meat — at least 72h before</h3>
       <div class="regimes-grid">
         <div class="regime-item"><input type="checkbox"><label data-fr>🥦 Végétarien</label><label data-en>🥦 Vegetarian</label><input class="regime-nb" placeholder="nb"></div>
@@ -1263,7 +1269,7 @@ body.gb-directe-mode #directe-block{display:block!important}
         <label data-fr>Précisions / allergènes à détailler :</label><label data-en>Details / allergens to specify:</label>
         <textarea id="regime-detail" placeholder="Ex: 2 personnes végétariennes, 1 allergie aux noix…"></textarea>
       </div>
-      <div class="regime-note" data-fr>⚠ À transmettre <strong>72h avant</strong> la prestation — passé ce délai le restaurant ne peut garantir la prise en compte des régimes spéciaux. Tous nos plats peuvent être préparés <strong>sans porc</strong> et avec <strong>viande halal</strong> sur demande.</div>
+      <div class="regime-note" data-fr>⚠ À transmettre <strong>72h avant</strong> — passé ce délai, aucune garantie de prise en compte. Plats <strong>sans porc</strong> et <strong>viande halal</strong> sur demande.</div>
       <div class="regime-note" data-en>⚠ Must be sent <strong>72h before</strong> — after this the restaurant cannot guarantee special arrangements. All dishes can be prepared <strong>pork-free</strong> and with <strong>halal meat</strong> on request.</div>
     </div><!-- /regimes-box -->
 
@@ -1374,8 +1380,8 @@ body.gb-directe-mode #directe-block{display:block!important}
     <h2 data-fr>Conditions Générales de Vente</h2>
     <h2 data-en>General Terms and Conditions</h2>
     <div class="cgv-text" data-fr>
-      <p>Les présentes conditions s'appliquent à toutes les prestations. Toute réservation implique leur acceptation.</p>
-      <h4>Tarifs</h4><p>Exprimés en dirhams TTC, par personne. Si la réservation a lieu plus de 10 mois avant, Le Grand Bazar peut appliquer ses tarifs en vigueur au moment de l'événement.</p>
+      <p>Ces conditions s'appliquent à toutes les prestations. Toute réservation vaut acceptation.</p>
+      <h4>Tarifs</h4><p>En dirhams TTC, par personne. Plus de 10 mois avant l'événement, Le Grand Bazar peut appliquer ses tarifs en vigueur.</p>
       <h4>Confirmation</h4><p>Effective après réception d'un acompte de 50% et du proforma signé « bon pour accord ».</p>
       <h4>Menu &amp; Régimes</h4><p>Choix définitif du menu : 6 jours avant. Régimes spéciaux : 72h avant minimum.</p>
       <h4>Annulation des convives</h4><p>Nombre définitif : 1 semaine avant. Personnes retirées : mêmes règles que l'annulation.</p>
@@ -1735,7 +1741,7 @@ function setSushiPrix(inp){
 function setPrix(inp){const item=inp.closest('.carte-item');if(item)item.dataset.prix=inp.value||'0';}
 function setPrixBar(inp){const item=inp.closest('.bar-item');if(item)item.dataset.prix=inp.value||'0';}
 function fmt(n){if(!n&&n!==0)return'— DH';return n.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' DH';}
-// ── CARTE 2027 (carte imprimée du 26/11/2026, définitive — Fabien 01/12/2026) ───────────────
+// ── CARTE 2027 (carte imprimée du 20/12/2026 ; mise à jour de l'outil le 29/12/2026 : + tartare thon, salade grecque, pastilla fruits de mer, linguine fruits de mer, sole, tajine bœuf courgette thym ; tajine kefta 150 ; nems au fromage non repris) ───────────────
 // Prix appliqués automatiquement quand la prestation est à partir du 01/01/2027. Un document enregistré AVANT cette mise à jour garde ses prix d'origine.
 // Les listes sont dans des fonctions : recalc() tourne dès le chargement de la page.
 function gbTarifs2027(){ return {
@@ -1743,13 +1749,14 @@ function gbTarifs2027(){ return {
   e1:90,e2:90,e4:110,e5:110,e6:140,e9:130,
   su14:90,su15:110,su16:140,
   pz1:90,pz2:90,pz3:110,pz4:130,pz6:130,pz7:140,
-  p1:110,p2:120,p3:130,p4:140,p5:155,p6:150,p7:140,p8:200,p9:180,p10:240,
+  p1:110,p2:120,p3:130,p4:140,p5:150,p6:150,p7:140,p8:200,p9:180,p10:240,
   i1:130,i3:120,i4:130,i5:120,i6:130,i8:140,i10:280,i11:250,i12:270,
   d1:110,d2:130,d3:110,d5:90,d7:90,d8:90,
-  vc0:90,vc1:90,vc2:90,vc3:90,vc4:90,vc5:90,vc6:90 }; }
+  vc0:90,vc1:90,vc2:90,vc3:90,vc4:90,vc5:90,vc6:90,
+  alcv1:110,alcv10:130,alcv13:110,alcv19:110,alcv2:110,alcv20:120,alcv21:130,alcv22:120,alcv23:140,alcv24:140,alcv25:150,alcv32:110,alcv33:110,alcv36:90,alcv37:90,alcv38:90,alcv39:90,alcv40:90,alcv41:90,alcv42:90,alcv43:90,alcv46:110,alcv47:110,alcv48:110,alcv49:110,alcv9:130,bb7:80,cc0:130,cc1:130,cc11:130,cc12:130,cc13:130,cc15:130,cc16:130,cc3:130,cc4:130,cc5:130,cc6:130,cc7:130,cc8:130,cc9:130,cd1:140,cd3:130,cs0:140,cs1:140,cs2:140,cs3:140,cs5:140,cs7:140,cs8:140 }; }
 // Plats absents de la carte 2027
-function gbRetires2027(){ return ['t2','t5','t11','e3','e7','e8','su1','su2','su3','su4','su5','su6','su7','su8','su9','su10','su11','su12','su13','pz5','p11','i2','i7','i9','i13','i14','d4','d6']; }
-// Boissons alcoolisées à la carte : la carte 2027 des alcools est en images, leurs prix ne sont pas encore reportés ici
+function gbRetires2027(){ return ['t2','t5','t11','e3','e7','e8','su1','su2','su3','su4','su5','su6','su7','su8','su9','su10','su11','su12','su13','pz5','p11','i2','i7','i9','i13','i14','d4','d6','alcv6','alcf6','alcv14','alcf14','alcv18','alcf18','alcv27','alcf27','alcv29','alcf29','alcv30','alcf30','bb3','bb9','bb10','cs4','cs6','cc2','cc10','cc14','cd0','cd2']; }
+// Boissons alcoolisées à la carte : prix 2027 reportés le 29/12/2026 (verres, cocktails, bière) ; les bouteilles et les vins gardent leurs prix 2026 (inchangés dans les fichiers 01/27)
 function gbAlcoolALaCarte(id){ return /^(alc|vinb|vv|ch|pr|cs|cc|cd|bb|bp)[a-z]*\d+$/.test(id||''); }
 function gbDate2027(){ return String((document.getElementById('inp-date-prestation')||{}).value||'')>='2027-01-01'; }
 function gbCarteActive(){ return window.gbCarteDoc ? window.gbCarteDoc : (gbDate2027()?'2027':'2026'); }
@@ -1758,7 +1765,7 @@ function gbAppliquerCarte(){
   const carte=gbCarteActive(), P=gbTarifs2027(), R=gbRetires2027();
   document.querySelectorAll('.carte-item[data-id],.bar-item[data-id]').forEach(function(el){
     const id=el.dataset.id;
-    if(el.dataset.nouveau){ el.style.display=(carte==='2027'||el.classList.contains('selected'))?'':'none'; return; }
+    if(el.dataset.nouveau){ el.style.display=((carte==='2027'&&id!=='e10')||el.classList.contains('selected'))?'':'none'; return; }
     const retire=R.indexOf(id)>=0;
     if(P[id]===undefined && !retire) return;
     if(el.dataset.prix26===undefined) el.dataset.prix26=el.getAttribute('data-prix')||'0';
@@ -1926,7 +1933,7 @@ function gbControleSaisie(){
     const R=gbRetires2027(), retires=[], alcools=[];
     document.querySelectorAll('.carte-item.selected[data-id],.bar-item.selected[data-id]').forEach(function(el){
       const nom=((el.querySelector('strong')||el).textContent||'').trim().slice(0,40);
-      if(R.indexOf(el.dataset.id)>=0) retires.push(nom); else if(gbAlcoolALaCarte(el.dataset.id)) alcools.push(nom);
+      if(R.indexOf(el.dataset.id)>=0) retires.push(nom); else if(false) alcools.push(nom);
     });
     if(retires.length) pb.push('PLAT(S) ABSENT(S) de la carte 2027 : '+retires.join(', ')+'.');
     if(alcools.length) pb.push('ALCOOL à la carte, prix 2027 NON VÉRIFIÉS : '+alcools.join(', ')+'.');
