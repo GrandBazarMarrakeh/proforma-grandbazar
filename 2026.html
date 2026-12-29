@@ -1759,7 +1759,7 @@ function gbRetires2027(){ return ['t2','t5','t11','e3','e7','e8','su1','su2','su
 // Boissons alcoolisées à la carte : prix 2027 reportés le 29/12/2026 (verres, cocktails, bière) ; les bouteilles et les vins gardent leurs prix 2026 (inchangés dans les fichiers 01/27)
 function gbAlcoolALaCarte(id){ return /^(alc|vinb|vv|ch|pr|cs|cc|cd|bb|bp)[a-z]*\d+$/.test(id||''); }
 function gbDate2027(){ return String((document.getElementById('inp-date-prestation')||{}).value||'')>='2027-01-01'; }
-function gbCarteActive(){ return window.gbCarteDoc ? window.gbCarteDoc : (gbDate2027()?'2027':'2026'); }
+function gbCarteActive(){ if(window.gbCarteDoc) return window.gbCarteDoc; var _d=String((document.getElementById('inp-date-prestation')||{}).value||''); return (!_d||_d>='2027-01-01')?'2027':'2026'; }   // sans date : carte 2027 (carte en vigueur dès le 01/01/2027) ; une date en 2026 garde les prix 2026
 function gbPrixDuDocument(){ window.gbCarteDoc=null; recalc(); }
 function gbAppliquerCarte(){
   const carte=gbCarteActive(), P=gbTarifs2027(), R=gbRetires2027();
